@@ -1,3 +1,4 @@
+```js
 {
   control: (styles: {}) => ({
     ...styles,
@@ -20,3 +21,4 @@
     zIndex: 3, // Without this menu will be overlapped by other fields
   }),
 };
+```
