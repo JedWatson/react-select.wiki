@@ -3,6 +3,7 @@
   control: (styles: {}) => ({
     ...styles,
     minHeight: '34px',
+    display: 'flex'
   }),
   clearIndicator: (styles: {}) => ({
     ...styles,
